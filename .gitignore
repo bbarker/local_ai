@@ -1,0 +1,22 @@
+# Rust build artifacts
+qwen3-proxy/target/
+
+# Runtime files
+.run/
+
+# Claude Code
+.claude/
+
+# Editor/IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
